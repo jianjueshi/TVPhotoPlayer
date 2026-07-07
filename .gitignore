@@ -1,32 +1,17 @@
-### IntelliJ IDEA ###
+*.iml
+.gradle/
+local.properties
+.idea/
+build/
 out/
-!**/src/main/**/out/
-!**/src/test/**/out/
-
-### Kotlin ###
-.kotlin
-
-### Eclipse ###
-.apt_generated
-.classpath
-.factorypath
-.project
-.settings
-.springBeans
-.sts4-cache
-bin/
-!**/src/main/**/bin/
-!**/src/test/**/bin/
-
-### NetBeans ###
-/nbproject/private/
-/nbbuild/
-/dist/
-/nbdist/
-/.nb-gradle/
-
-### VS Code ###
-.vscode/
-
-### Mac OS ###
+.kotlin/
 .DS_Store
+captures/
+.externalNativeBuild/
+.cxx/
+
+# 签名与私密配置，不进版本库
+*.jks
+*.keystore
+keystore.properties
+app/google-services.json

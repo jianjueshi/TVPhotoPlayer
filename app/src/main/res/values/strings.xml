@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TV数字标牌</string>
+    <string name="hint_no_media">暂无素材\n等待从云端同步，或检查网络连接</string>
+
+    <string name="setup_title">设备设置</string>
+    <string name="setup_store_id_label">门店ID（对应云端 stores/&lt;门店ID&gt;/ 目录）</string>
+    <string name="setup_store_id_empty">（未设置）</string>
+    <string name="setup_backspace">删除</string>
+    <string name="setup_clear">清空</string>
+    <string name="setup_duration_label">图片显示时长：</string>
+    <string name="setup_duration_value">%d 秒</string>
+    <string name="setup_save">保存并返回</string>
+    <string name="setup_exit">退出应用</string>
+</resources>
